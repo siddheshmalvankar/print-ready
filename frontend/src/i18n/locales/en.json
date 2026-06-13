@@ -1,0 +1,24 @@
+{
+  "nav.logo": "PrintReady India",
+  "nav.search": "Search templates",
+  "nav.myOrders": "My Orders",
+  "nav.support": "Support",
+  "home.heroTitle": "Printable templates for every Indian family moment",
+  "home.heroCopy": "Choose a curated design, personalize the text, pay securely, and download print-ready files instantly.",
+  "home.start": "Browse Templates",
+  "home.categories": "Featured Categories",
+  "home.languages": "Popular Languages",
+  "home.trending": "Trending Products",
+  "home.bestSellers": "Best Sellers",
+  "home.newArrivals": "New Arrivals",
+  "home.testimonials": "Customer Testimonials",
+  "home.faq": "FAQ",
+  "home.newsletter": "Newsletter",
+  "product.customize": "Customize",
+  "product.quickPreview": "Quick Preview",
+  "product.buy": "Buy Now",
+  "checkout.email": "Email",
+  "checkout.pay": "Pay Securely",
+  "admin.dashboard": "Dashboard"
+}
+

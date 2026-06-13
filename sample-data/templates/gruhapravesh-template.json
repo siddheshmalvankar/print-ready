@@ -1,0 +1,61 @@
+{
+  "template_id": "tpl_gruhapravesh_001_v1",
+  "product_id": "prod_gruhapravesh_marathi_001",
+  "name": "Marathi Gruhapravesh Classic",
+  "version": 1,
+  "language": "mr",
+  "category_id": "invitations-house-warming",
+  "canvas": {"x": 0, "y": 0, "width": 1240, "height": 1748},
+  "background_asset": "sample-data/assets/gruhapravesh-bg.png",
+  "preview_asset": "/assets/previews/gruhapravesh-preview.jpg",
+  "fonts": [
+    {
+      "family": "Noto Sans Devanagari",
+      "source": "https://fonts.gstatic.com/s/notosansdevanagari",
+      "weight": 400,
+      "language_codes": ["mr", "hi"]
+    }
+  ],
+  "editable_fields": [
+    {"id": "name", "label_key": "form.name", "kind": "text", "required": true, "max_length": 80},
+    {"id": "eventDate", "label_key": "form.date", "kind": "text", "required": true, "max_length": 40},
+    {"id": "venue", "label_key": "form.venue", "kind": "text", "required": true, "max_length": 160}
+  ],
+  "text_elements": [
+    {
+      "field_id": "name",
+      "box": {"x": 140, "y": 560, "width": 960, "height": 100},
+      "font_family": "Noto Sans Devanagari",
+      "font_size": 54,
+      "min_font_size": 30,
+      "color": "#7A271A",
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "field_id": "eventDate",
+      "box": {"x": 180, "y": 760, "width": 880, "height": 80},
+      "font_family": "Noto Sans Devanagari",
+      "font_size": 42,
+      "min_font_size": 26,
+      "color": "#202124",
+      "align": "center",
+      "line_height": 1.15
+    },
+    {
+      "field_id": "venue",
+      "box": {"x": 180, "y": 900, "width": 880, "height": 180},
+      "font_family": "Noto Sans Devanagari",
+      "font_size": 34,
+      "min_font_size": 22,
+      "color": "#202124",
+      "align": "center",
+      "line_height": 1.2
+    }
+  ],
+  "output_formats": ["pdf", "png", "jpg"],
+  "watermark": {"text": "PrintReady Preview", "opacity": 0.18, "rotation": -30, "repeat": true},
+  "price": {"currency": "INR", "amount": 9900},
+  "status": "published"
+}
+

@@ -1,0 +1,25 @@
+{
+  "id": "prod_gruhapravesh_marathi_001",
+  "slug": "marathi-house-warming-invitation",
+  "title": {
+    "en": "Marathi House Warming Invitation",
+    "mr": "मराठी गृहप्रवेश निमंत्रण",
+    "hi": "मराठी गृहप्रवेश निमंत्रण"
+  },
+  "description": {
+    "en": "A clean, family-friendly house warming invitation template with Marathi text support.",
+    "mr": "मराठी मजकूरासाठी तयार केलेले सुंदर गृहप्रवेश निमंत्रण टेम्पलेट.",
+    "hi": "मराठी टेक्स्ट सपोर्ट वाला सुंदर गृहप्रवेश निमंत्रण टेम्पलेट."
+  },
+  "language_codes": ["mr", "hi", "en"],
+  "category_id": "invitations-house-warming",
+  "template_ids": ["tpl_gruhapravesh_001_v1"],
+  "preview_image": "/assets/previews/gruhapravesh-preview.jpg",
+  "price": {"currency": "INR", "amount": 9900},
+  "rating": 4.8,
+  "review_count": 38,
+  "sales_count": 152,
+  "status": "published",
+  "search_keywords": ["marathi", "house warming", "gruhapravesh", "गृहप्रवेश", "invitation"]
+}
+

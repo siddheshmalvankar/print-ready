@@ -1,0 +1,16 @@
+.DS_Store
+.env
+*.local
+
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
